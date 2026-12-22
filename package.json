@@ -1,0 +1,8 @@
+{
+  "name": "peristyle-wallet-deploy",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "deploy": "node deploy.mjs" },
+  "dependencies": { "viem": "^2.58.14" }
+}
